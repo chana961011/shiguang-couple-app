@@ -1,4 +1,4 @@
-const CACHE = 'twogether-bubu-yier-v16-20261126';
+const CACHE = 'twogether-bubu-yier-v17-20261126';
 const APP_ROOT = new URL('./', self.registration.scope);
 const HOME = APP_ROOT.href;
 const scoped = (value) => new URL(String(value || '').replace(/^\//, ''), APP_ROOT).href;
